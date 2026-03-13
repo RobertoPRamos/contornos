@@ -7,12 +7,12 @@ public class Ex2avContornos {
        Calculadora calc = new Calculadora();
 
        int a = 10;
-       int b = 5;
+       int valor2 = 5;
 
-       System.out.println("Suma: " + calc.suma(a, b));
-       System.out.println("Resta: " + calc.resta(a, b));
-       System.out.println("Multiplicación: " + calc.multiplicacion(a, b));
-       System.out.println("División: " + calc.division(a, b));
+       System.out.println("Suma: " + calc.suma(a, valor2));
+       System.out.println("Resta: " + calc.resta(a, valor2));
+       System.out.println("Multiplicación: " + calc.multiplica(a, valor2));
+       System.out.println("División: " + calc.division(a, valor2));
 
        int[] numeros = {4, 6, 8, 10};
 
